@@ -1,0 +1,56 @@
+/* 1. Reset dasar biar rapi */
+body {
+    background-color: #f0f2f5; /* Warna abu muda */
+    font-family: sans-serif;
+    display: flex;           /* TEKNIK FLEXBOX: Biar konten di tengah layar */
+    justify-content: center; /* Tengah secara horizontal */
+    align-items: center;     /* Tengah secara vertikal */
+    height: 100vh;           /* Tinggi layar full */
+    margin: 0;
+}
+
+/* 2. Kotak Kartu Aplikasinya */
+.kotak-aplikasi {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;     /* Sudut tumpul */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Bayangan tipis */
+    width: 350px;
+    text-align: center;
+}
+
+/* 3. Input dan Tombol */
+input {
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: #007bff; /* Warna biru */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3; /* Biru lebih gelap pas disentuh mouse */
+}
+
+/* 4. Daftar Listnya */
+ul {
+    list-style-type: none; /* Hilangkan titik bullet point */
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+}
+
+li {
+    background: #eee;
+    margin-bottom: 5px;
+    padding: 10px;
+    border-radius: 5px;
+}
